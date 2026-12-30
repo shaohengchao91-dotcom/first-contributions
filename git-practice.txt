@@ -1,0 +1,6 @@
+Hello GitHub!
+
+I am learning Git.
+I can clone a repository.
+I can create and edit files.
+I am learning add, commit and push.
